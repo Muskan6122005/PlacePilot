@@ -2,6 +2,8 @@
 
 PlacePilot is a modern full-stack AI-powered placement preparation and tracking platform.
 
+## Live Demo: https://placepilot-e3b1c.web.app
+
 ## Features
 - **Authentication**: Secure login/signup using Firebase Auth.
 - **Dynamic Dashboard**: Activity matrices, daily tracking, progress tracking.
