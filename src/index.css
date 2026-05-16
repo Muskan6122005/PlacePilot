@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-dark-900 text-academia-parchment font-sans antialiased selection:bg-future-cyan selection:text-dark-900;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    overflow-x: hidden;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif text-academia-gold tracking-wide;
+  }
+
+  code, pre {
+    @apply font-mono;
+  }
+}
+
+@layer components {
+  /* Glassmorphism panel styling */
+  .glass-panel {
+    @apply bg-dark-800/80 backdrop-blur-md border border-white/5 shadow-xl rounded-2xl;
+  }
+  
+  /* Buttons */
+  .btn-primary {
+    @apply px-6 py-2.5 rounded-lg font-medium transition-all duration-300 relative overflow-hidden;
+    background: linear-gradient(135deg, #1f1c22, #141215);
+    border: 1px solid rgba(205, 164, 52, 0.3);
+    color: #cda434;
+  }
+  
+  .btn-primary:hover {
+    @apply shadow-[0_0_15px_rgba(205,164,52,0.4)];
+    border-color: #cda434;
+  }
+
+  .btn-cyber {
+    @apply px-6 py-2.5 rounded-lg font-medium transition-all duration-300 bg-transparent;
+    border: 1px solid #00f0ff;
+    color: #00f0ff;
+    text-shadow: 0 0 5px rgba(0, 240, 255, 0.5);
+  }
+
+  .btn-cyber:hover {
+    @apply bg-future-cyan/10 shadow-[0_0_15px_rgba(0,240,255,0.4)];
+  }
+
+  .input-field {
+    @apply w-full bg-dark-900/50 border border-white/10 rounded-lg px-4 py-3 text-academia-parchment focus:outline-none focus:border-future-cyan focus:ring-1 focus:ring-future-cyan transition-colors font-mono text-sm;
+  }
+
+  /* Custom Scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0a090b; 
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #1f1c22; 
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #cda434; 
+  }
+}
+
+/* Futuristic grid background */
+.bg-grid {
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
